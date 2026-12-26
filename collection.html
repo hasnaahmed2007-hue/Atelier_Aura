@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse Atelier Aura optical glasses, polarized sunglasses, and blue-light frames with live search and category filters.">
+  <title>Collection | Atelier Aura</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo">Atelier <span>Aura</span></a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="collection.html" class="active" aria-current="page">Collection</a></li>
+          <li><a href="frame-details.html">Frame Details</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a href="collection.html" class="cart-badge">Bag <span class="cart-count">0</span></a>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Curated Catalog</p>
+          <h1>Eyewear Collection</h1>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="search-frames" placeholder="Search by frame name or style..." aria-label="Search frames">
+        <div class="filter-buttons">
+          <button type="button" class="btn btn-outline active" data-filter="all">All</button>
+          <button type="button" class="btn btn-outline" data-filter="optical">Optical</button>
+          <button type="button" class="btn btn-outline" data-filter="sun">Sun</button>
+          <button type="button" class="btn btn-outline" data-filter="blue-light">Blue Light</button>
+        </div>
+      </div>
+
+      <div class="card-grid">
+        <article class="product-card" data-category="optical" data-name="Solis Wire">
+          <img src="images/frame-solis-gold.jpg" alt="Solis Wire brushed-gold optical glasses">
+          <div class="product-body">
+            <span class="product-category">Optical</span>
+            <h2>Solis Wire</h2>
+            <p>Featherweight brushed-gold titanium with subtle oval proportions.</p>
+            <p class="product-price">$240</p>
+            <div class="product-actions">
+              <a href="frame-details.html?id=solis-wire" class="btn btn-outline">Details</a>
+              <button type="button" class="btn btn-primary" data-add-cart data-id="solis-wire" data-name="Solis Wire" data-price="240">Add to Bag</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="sun" data-name="Claire Tortoise">
+          <img src="images/frame-claire-tortoise.jpg" alt="Claire Tortoise warm acetate sunglasses">
+          <div class="product-body">
+            <span class="product-category">Sun</span>
+            <h2>Claire Tortoise</h2>
+            <p>Rich Italian tortoiseshell acetate paired with polarized espresso lenses.</p>
+            <p class="product-price">$280</p>
+            <div class="product-actions">
+              <a href="frame-details.html?id=claire-tortoise" class="btn btn-outline">Details</a>
+              <button type="button" class="btn btn-primary" data-add-cart data-id="claire-tortoise" data-name="Claire Tortoise" data-price="280">Add to Bag</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="blue-light" data-name="Nuit Obsidian">
+          <img src="images/frame-nuit-black.png" alt="Nuit Obsidian black blue-light glasses">
+          <div class="product-body">
+            <span class="product-category">Blue Light</span>
+            <h2>Nuit Obsidian</h2>
+            <p>Architectural dark frames engineered for extended screen clarity.</p>
+            <p class="product-price">$220</p>
+            <div class="product-actions">
+              <a href="frame-details.html?id=nuit-obsidian" class="btn btn-outline">Details</a>
+              <button type="button" class="btn btn-primary" data-add-cart data-id="nuit-obsidian" data-name="Nuit Obsidian" data-price="220">Add to Bag</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="sun" data-name="Vera Cat-Eye">
+          <img src="images/frame-vera-cateye.jpg" alt="Vera Cat-Eye burgundy and tortoiseshell sunglasses">
+          <div class="product-body">
+            <span class="product-category">Sun</span>
+            <h2>Vera Cat-Eye</h2>
+            <p>Sculpted cat-eye silhouette with warm amber-tinted UV protection.</p>
+            <p class="product-price">$295</p>
+            <div class="product-actions">
+              <a href="frame-details.html?id=vera-cateye" class="btn btn-outline">Details</a>
+              <button type="button" class="btn btn-primary" data-add-cart data-id="vera-cateye" data-name="Vera Cat-Eye" data-price="295">Add to Bag</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Atelier Aura</h3>
+        <p>Refined eyewear crafted for clarity, balance, and enduring style.</p>
+      </div>
+      <div>
+        <h3>Pages</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="collection.html">Collection</a></li>
+          <li><a href="frame-details.html">Frame Details</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Atelier</h3>
+        <p>concierge@atelieraura.example</p>
+        <p>Mon - Sat: 10:00 - 20:00</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>Atelier Aura Eyewear. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/catalog.js"></script>
+</body>
+</html>

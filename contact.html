@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book an eyewear fitting or contact the Atelier Aura concierge team.">
+  <title>Contact | Atelier Aura</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo">Atelier <span>Aura</span></a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="collection.html">Collection</a></li>
+          <li><a href="frame-details.html">Frame Details</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a href="collection.html" class="cart-badge">Bag <span class="cart-count">0</span></a>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container contact-layout">
+      <div>
+        <p class="eyebrow">Private Appointments</p>
+        <h1>Book a Fitting</h1>
+        <p>Share your preferred frame style or prescription notes and our specialists will confirm your consultation.</p>
+      </div>
+
+      <form id="consultation-form" class="form-card" novalidate>
+        <div class="form-group">
+          <label for="full-name">Full Name</label>
+          <input type="text" id="full-name" name="fullName">
+          <small class="error-text" id="full-name-error"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email">
+          <small class="error-text" id="email-error"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message or Frame Preference</label>
+          <textarea id="message" name="message" rows="4"></textarea>
+          <small class="error-text" id="message-error"></small>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Send Request</button>
+        <p id="form-success" class="success-text" aria-live="polite"></p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Atelier Aura</h3>
+        <p>Refined eyewear crafted for clarity, balance, and enduring style.</p>
+      </div>
+      <div>
+        <h3>Pages</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="collection.html">Collection</a></li>
+          <li><a href="frame-details.html">Frame Details</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Atelier</h3>
+        <p>concierge@atelieraura.example</p>
+        <p>Mon - Sat: 10:00 - 20:00</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>Atelier Aura Eyewear. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
